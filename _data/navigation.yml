@@ -1,0 +1,13 @@
+# Sidebar menu. Add a line to add a page to the menu.
+# A "group" makes a small heading (like "• misc") with indented entries below it.
+# The Japanese site uses url_ja where given.
+- title: top
+  url: /
+  url_ja: /ja/
+- group: misc
+  items:
+    - title: contact
+      url: /contact/
+      url_ja: /ja/contact/
+    - title: fotos
+      url: /photos/

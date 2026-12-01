@@ -1,0 +1,16 @@
+title: Brain Image Analysis Unit
+description: Brain Image Analysis Unit, RIKEN Center for Brain Science
+url: https://brainimageanalysis.github.io   # change to https://bia.riken.jp once the domain points here
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, lang: en }
+
+exclude:
+  - README.md

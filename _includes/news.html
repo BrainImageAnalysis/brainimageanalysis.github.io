@@ -1,0 +1,14 @@
+{%- comment -%} Usage: {% include news.html data=site.data.news %} {%- endcomment -%}
+<div class="box">
+<ul class="news">
+{%- for y in include.data %}
+  <li><span class="year">{{ y.year }}</span>
+    <ul>
+    {%- for item in y.items %}
+      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+    {%- endfor %}
+    </ul>
+  </li>
+{%- endfor %}
+</ul>
+</div>

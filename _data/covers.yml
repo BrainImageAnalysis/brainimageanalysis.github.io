@@ -1,0 +1,20 @@
+# "Our Research On Cover Pages". image: path under /assets/media/ or a full URL.
+- image: https://www.rsipvision.com/MIDL2021/files/assets/cover300.jpg
+  link: https://www.rsipvision.com/MIDL2021/14/
+  text: Our brain images appeared on a cover of the MIDL (Medical Imaging with Deep Learning) 2021 conference magazine.
+
+- image: cov200h.png
+  link: https://www.cell.com/neuron/fulltext/S0896-6273(23)00338-0
+  text: Our research inspired a Neuron cover. Artwork by Natsuko Miyazaki (Space-Time Inc.).
+
+- image: https://www.riken.jp/medialibrary/riken/pr/publications/riken_research/rr202312_th.jpg
+  link: https://www.riken.jp/medialibrary/riken/pr/publications/riken_research/2023/rr202312.pdf
+  text: Our brain connectivity image was used in a cover design of the RIKEN RESEARCH magazine.
+
+- image: book_cover.jpg
+  link: https://www.yodosha.co.jp/jikkenigaku/book/9784758104180/index.html
+  text: One of our images showing brain connectivity was used for the design of a book cover.
+
+- image: cshp.jpg
+  link: https://cshprotocols.cshlp.org/content/2024/12.cover-expansion
+  text: The cover page features a neuron image created by Kimura et al. as part of a workflow demonstration for software designed for terminal detection.

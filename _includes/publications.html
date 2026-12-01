@@ -1,0 +1,18 @@
+<p>( 📚published manuscript, conference paper or short paper, 📢abstract, 📝 preprint)</p>
+{%- for y in site.data.publications %}
+<h3>{{ y.year }}</h3>
+<ul class="pubs">
+  {%- for p in y.items %}
+  {%- assign icon = "📚" -%}
+  {%- if p.type == "abstract" %}{% assign icon = "📢" %}{% elsif p.type == "preprint" %}{% assign icon = "📝" %}{% endif %}
+  <li>{{ icon }}<strong>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</strong>
+    <ul>
+      {%- if p.authors %}<li>{{ p.authors }}</li>{% endif %}
+      {%- if p.venue %}<li>{{ p.venue }}</li>{% endif %}
+      {%- if p.note %}<li>{{ p.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endif %}
+    </ul>
+    {%- if p.video %}{% include youtube.html id=p.video %}{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- endfor %}

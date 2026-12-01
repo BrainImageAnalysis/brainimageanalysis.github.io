@@ -1,0 +1,10 @@
+<div class="covers">
+{%- for c in site.data.covers %}
+  {%- assign src = c.image -%}
+  {%- unless src contains "://" -%}{%- assign src = '/assets/media/' | append: c.image | relative_url -%}{%- endunless %}
+  <figure class="cover">
+    <a href="{{ c.link }}"><img src="{{ src }}" alt="" loading="lazy"></a>
+    <figcaption>{{ c.text }}</figcaption>
+  </figure>
+{%- endfor %}
+</div>

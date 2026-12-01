@@ -1,0 +1,15 @@
+<script>
+  // Old DokuWiki links (e.g. bia.riken.jp/doku.php?id=misc:contact) -> new pages.
+  (function () {
+    var id = new URLSearchParams(location.search).get("id");
+    if (!id) return;
+    var map = {
+      "top": "/", "start": "/", "top_ja": "/ja/",
+      "misc:contact": "/contact/", "misc:contact_ja": "/ja/contact/",
+      "misc:fotos": "/photos/",
+      "members:henrik": "/members/henrik/"
+    };
+    var target = map[id.toLowerCase()] || "/";
+    if (target !== location.pathname) location.replace("{{ site.baseurl }}" + target);
+  })();
+</script>

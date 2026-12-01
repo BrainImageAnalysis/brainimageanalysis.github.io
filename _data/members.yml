@@ -1,0 +1,45 @@
+# Current members, shown in this order on the home page (English and Japanese).
+# photo: path under /assets/media/  (use members/person.svg if there is no photo)
+# link:  where the portrait links to (a site page like /members/henrik/ or any URL)
+# name_ja / role_ja: optional Japanese versions; English is used if missing.
+- name: Henrik Skibbe
+  name_ja: スキッベ・ヘンリック
+  role: Unit Leader
+  role_ja: ユニットリーダー
+  photo: members/member_henrik.jpg
+  link: /members/henrik/
+
+- name: Itsuko Ishii
+  name_ja: 石居 伊都子
+  role: Technical Staff
+  role_ja: テクニカルスタッフ
+  photo: members/person.svg
+  link: /contact/
+
+- name: Peerawat Pannattee
+  role: Postdoctoral researcher
+  photo: picture_peerawat.jpg
+  link: https://scholar.google.com/citations?user=hccPD8UAAAAJ&hl=en
+
+- name: Méghane Decroocq
+  role: Visiting Scientist
+  affiliation: (Assistant Professor, Tokyo International University)
+  photo: photo_meghane.jpg
+  link: /contact/
+
+- name: Febrian Rachmadi
+  role: Visiting Scientist
+  affiliation: Faculty of Computer Science, Universitas Indonesia
+  photo: members/member_febrian.jpg
+  link: https://febrianrachmadi.github.io/
+
+- name: Michał Byra
+  role: Visiting Scientist
+  affiliation: (Assistant Professor, Polish Academy of Sciences, Warsaw)
+  photo: members/member_michal.jpg
+  link: https://www.ippt.pan.pl/en/staff/?osoba=mbyra
+
+- name: Charissa Poon
+  role: Visiting Scientist
+  photo: members/member_charissa.jpg
+  link: https://scholar.google.com/citations?hl=en&user=fhH_l9sAAAAJ

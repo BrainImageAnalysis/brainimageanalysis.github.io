@@ -1,0 +1,13 @@
+{%- assign ja = false -%}{%- if page.lang == "ja" -%}{%- assign ja = true -%}{%- endif -%}
+<div class="members">
+{%- for m in site.data.members %}
+  <div class="member">
+    <a class="portrait" href="{{ m.link | relative_url }}">
+      <img src="{{ '/assets/media/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">
+    </a>
+    <div class="member-name">{% if ja and m.name_ja %}{{ m.name_ja }}{% else %}{{ m.name }}{% endif %}</div>
+    <div class="member-role">{% if ja and m.role_ja %}{{ m.role_ja }}{% else %}{{ m.role }}{% endif %}</div>
+    {%- if m.affiliation %}<div class="member-affil">{{ m.affiliation }}</div>{% endif %}
+  </div>
+{%- endfor %}
+</div>

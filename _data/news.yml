@@ -1,0 +1,52 @@
+# News, newest first. Markdown links work: [text](url)
+- year: 2026
+  items:
+    - "A MIDL short-paper has been accepted. Congratulations to Peerawat! 🎉"
+    - "A MIDL short-paper has been accepted. Congratulations to Meghane! 🎉"
+- year: 2025
+  items:
+    - "Peerawat has joined us as Postdoctoral researcher"
+    - "A paper has been accepted for presenting at the MICCAI 2025 Workshop on Shape in Medical Imaging! 🎉 Congratulations to Meghane! 🎉"
+    - "Our Nature Scientific Reports paper is online! 🎉 Congratulations to Febrian! 🎉"
+- year: 2024
+  items:
+    - "The BMCR related content has been moved to a new homepage: <https://bmcr.brainminds.jp/>"
+    - "A MIDL short-paper has been accepted. Congratulations to Charissa! 🎉"
+    - "A MIDL paper has been accepted. Congratulations to Meghane! 🎉"
+    - "Our paper about instance-level loss functions is online. Congratulations to Febrian! 🎉"
+    - "[Our collaborative research has been awarded with the RIKEN 「理研栄峰賞」award](https://www.riken.jp/pr/news/2024/20240314_2/index.html)"
+- year: 2023
+  items:
+    - "An image generated in our group made it onto the front page of [RIKEN Research](https://www.riken.jp/medialibrary/riken/pr/publications/riken_research/2023/rr202312.pdf) Winter 2023"
+    - "Méghane Decroocq has joined us as a JSPS postdoctoral fellow."
+    - "Our Nature Scientific Reports paper is online! 🎉"
+    - "[RIKEN Research News: Mapping connections of the marmoset prefrontal cortex](https://www.riken.jp/en/news_pubs/research_news/rr/20231010_1/index.html)"
+    - "[マーモセットの前頭前野結合マップを作成・公開](https://www.riken.jp/press/2023/20230517_1/index.html)"
+    - "Our contribution to the Brain/MINDS *Nature* Advertisement feature is [online](https://www.nature.com/articles/d42473-023-00136-2)"
+    - "A MICCAI paper has been accepted. Congratulations to Michal! 🎉"
+    - "Our PLoS Biology paper is online! 🎉"
+    - "An MIDL paper has been accepted. Congratulations to Febrian! 🎉"
+    - "An ISBI paper has been accepted. Congratulations to Charissa! 🎉"
+- year: 2022
+  items:
+    - "Binbin Xu has joined us as a Visiting Researcher."
+    - "Michal Byra has joined us as a JSPS postdoctoral fellow."
+    - "Our new website is online! 🎉"
+    - "Charissa's Kakenhi proposal has been accepted! 🎉😻"
+    - "Michal Byra has joined us as a visiting researcher."
+    - "Matthias Schlachter has joined us as a Riken Special Postdoctoral Researcher."
+- year: 2021
+  items:
+    - "The Best Paper Award for the 2021 PRIME workshop was awarded to Febrian! 🎉"
+    - "Febrian became a Riken Special Postdoctoral Researcher."
+    - "Febrian's Kakenhi proposal has been accepted! 🎉"
+    - "Charissa Poon joined us as a postdoctoral researcher."
+    - "Yasutaka Odo has started working with us as a student trainee."
+    - "[Our research appeared in the MIDL conference magazine](https://www.rsipvision.com/MIDL2021/14/) 🎉"
+    - "[マーモセットの遺伝子発現データベースを公開](https://www.riken.jp/press/2021/20210427_1/index.html) (press release)"
+- year: 2020
+  items:
+    - "Marco Reisert has joined us as a visiting researcher."
+    - "[Japan’s big brain project: advances light up marmoset brains](https://www.riken.jp/en/news_pubs/research_news/rr/20200925_2/index.html) (press release)"
+    - "Febrian Rachmadi joined us as a research scientist."
+    - "[Construction of the Rooms have been completed!! We are moving in](https://cbs.riken.jp/en/faculty/bia/).🎉"
