@@ -1,6 +1,6 @@
 # Brain Image Analysis Unit website
 
-Source of the lab homepage (formerly the DokuWiki at bia.riken.jp), built by GitHub Pages with Jekyll.
+Source of the lab homepage, built by GitHub Pages with Jekyll.
 Every push to `main` republishes the site within about a minute.
 
 ## Common edits
@@ -55,9 +55,3 @@ conda create -n jekyll -c conda-forge ruby compilers make   # once
 conda activate jekyll && gem install jekyll                 # once
 conda activate jekyll && jekyll serve --livereload          # http://localhost:4000
 ```
-
-## Domain
-
-`bia.riken.jp` is served through a `CNAME` file in this repo plus a DNS CNAME record
-(`bia.riken.jp -> brainimageanalysis.github.io`) managed by RIKEN IT.
-Old DokuWiki links (`doku.php?id=...`) are redirected by `_includes/legacy-redirect.html`.
